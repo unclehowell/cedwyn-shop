@@ -1,6 +1,6 @@
 (function () {
   "use strict";
-  var GALLERY_URL = "https://bucklerfamily.estate/_cedwyn/flower-gallery/artworks.json";
+  var GALLERY_URL = "../api/gallery";
   var CONFIG_URL = "../data/nft-merch-products.json";
   var grid = document.getElementById("nm-grid");
   var search = document.getElementById("nm-search");
