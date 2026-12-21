@@ -7,8 +7,26 @@
 <script src="https://bucklerfamily.estate/ebook/cta.js" defer></script>
 <script>window.__cedwynLP="/shop/"</script><script src="https://bucklerfamily.estate/_cedwyn/ghf/ghf-boot.js?v=2.1.30"></script>
 <script src="https://research.bucklerfamily.estate/estate-tour.js?v=20261024" defer data-estate-tour-loader></script>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var artwork = params.get("artwork");
+  if (!artwork || !/^NFA-\d{4}$/.test(artwork)) return;
+  var target = new URL("nft-merch/", window.location.href);
+  target.searchParams.set("artwork", artwork);
+  var product = params.get("product");
+  if (product) target.searchParams.set("product", product);
+  window.location.replace(target.toString());
+})();
+</script>
 </head><body class="sl-home">
 <main data-cw-nolevels>
+<section class="sh-sec" id="nft-merchandise">
+  <p class="sh-kind">New collection · NFT Flower Gallery</p>
+  <h2>Cedwyn artwork on everyday objects</h2>
+  <p class="sh-lead">Browse the Gallery and choose an artwork for a mug, T-shirt, wall print, placemat, notebook or cushion. Product mockups and paid checkout are being configured; nothing in this preview is offered for sale yet.</p>
+  <a class="sl-btn" href="nft-merch/">Explore the NFT merchandise collection</a>
+</section>
 <section class="sh-sec sh-products" id="products">
 <div class="sh-viewbar" role="group" aria-labelledby="sh-view-label">
   <span class="sh-view-label" id="sh-view-label">Card size</span>
