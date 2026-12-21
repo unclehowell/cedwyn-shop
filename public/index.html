@@ -11,7 +11,7 @@
 (function () {
   var params = new URLSearchParams(window.location.search);
   var artwork = params.get("artwork");
-  if (!artwork || !/^NFA-\\d{4}$/.test(artwork)) return;
+  if (!artwork || !/^NFA-\d{4}$/.test(artwork)) return;
   var target = new URL("nft-merch/", window.location.href);
   target.searchParams.set("artwork", artwork);
   var product = params.get("product");
