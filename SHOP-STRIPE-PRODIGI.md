@@ -4,7 +4,7 @@ Owner instruction: 21 December 2026. Repository: `unclehowell/cedwyn-shop`. Cano
 
 ## Current implementation
 
-- Existing Cloudflare Pages project: `bucklerfamily-shop`; existing production-only KV namespace: `cedwyn-shop-orders`.
+- Existing Cloudflare Pages project: `bucklerfamily-shop`. Production retains the existing `cedwyn-shop-orders` KV namespace; preview now has its own `cedwyn-shop-orders-preview` namespace so test orders cannot mix with production.
 - Existing open PR #16 is a separate request-to-order implementation. Its branch is not modified.
 - The authoritative Flower Gallery catalogue contains 134 artwork records with stable `NFA-####` IDs. The merchandise preview reads that source directly; it does not duplicate the Gallery data.
 - The new preview supports six intended families: mugs, T-shirts, wall prints, placemats, stationery/notebooks and cushions.
