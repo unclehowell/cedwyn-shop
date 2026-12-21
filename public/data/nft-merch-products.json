@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "provider": "Prodigi",
+  "providerApiVersion": "v5",
+  "currency": "GBP",
+  "liveCheckoutEnabled": false,
+  "families": [
+    {
+      "id": "mug",
+      "label": "Mugs and drinkware",
+      "description": "Ceramic photo mugs and other drinkware.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    },
+    {
+      "id": "t-shirt",
+      "label": "T-shirts",
+      "description": "Made-to-order printed apparel.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    },
+    {
+      "id": "wall-print",
+      "label": "Wall photographs and fine-art prints",
+      "description": "Unframed and framed wall prints.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    },
+    {
+      "id": "placemat",
+      "label": "Placemats",
+      "description": "Printed table placemats.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    },
+    {
+      "id": "stationery",
+      "label": "Stationery and notebooks",
+      "description": "Cards, notebooks and journals.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    },
+    {
+      "id": "cushion",
+      "label": "Cushions and pillow covers",
+      "description": "Made-to-order printed cushions and covers.",
+      "status": "draft",
+      "sku": null,
+      "mockupReady": false
+    }
+  ]
+}
