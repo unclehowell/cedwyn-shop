@@ -60,6 +60,8 @@ Paid checkout and live fulfilment stay disabled until:
 
 ## MCP / agent operations
 
-The storefront calls provider APIs from server-side Pages Functions. A private MCP adapter can later expose catalogue, mockup, quote, order and tracking operations to the agent swarm. Printify's official MCP is currently documented as available through Claude rather than ChatGPT, so this implementation does not depend on it.
+A private MCP adapter is a required part of the finished operation, not a customer-facing feature. It must expose authenticated tools for Gallery lookup, supplier catalogue search, SKU/variant validation, artwork-to-print-area mapping, mockup generation, delivered-cost quotes, draft product creation, controlled publication, paid-order inspection, fulfilment submission, shipment tracking and exception handling. Refunds, live product publication, supplier charges and other irreversible actions must have explicit confirmation gates.
+
+The storefront itself calls provider APIs from server-side Pages Functions. The MCP adapter must use the same server-side service layer and idempotency rules; it must never expose provider credentials or customer/payment data in tool output or logs. Printify's official MCP is currently documented as available through Claude rather than ChatGPT, so this implementation does not depend on it.
 
 No new domain, paid Shopify/Wix subscription, advertising spend, samples or paid hosting are part of this setup.
