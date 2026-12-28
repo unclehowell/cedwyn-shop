@@ -14,11 +14,11 @@ HEAD = """<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta na
 <script src="https://bucklerfamily.estate/ebook/cta.js" defer></script>
 <script>window.__cedwynLP="/shop/"</script><script src="https://bucklerfamily.estate/_cedwyn/ghf/ghf-boot.js?v=2.1.30"></script>
 </head><body class="sl-home">
-<header class="sl-nav"><nav class="top" aria-label="Site"><a href="/"><strong>Cedwyn Estate shop</strong></a><a href="/#products">Collection</a><a href="https://ebooks.bucklerfamily.estate/">E-books</a><a class="sl-ghost" href="https://greathousefarmwiki.wordpress.com/">Legal Wiki</a></nav></header>
+<header class="sl-nav"><nav class="top" aria-label="Site"><a href="/"><strong>Cedwyn Estate shop</strong></a><a href="/#products">Collection</a><a href="https://bucklerfamily.estate/ebooks/">E-books</a><a class="sl-ghost" href="https://bucklerfamily.estate/docs/">Legal Wiki</a></nav></header>
 """
 FOOT = """<footer class="sl-foot"><div class="sl-foot-in"><a class="sl-foot-title" href="/">Cedwyn Estate shop · Tŷ Mawr / Great House Farm</a>
-<a href="https://bucklerfamily.estate/">&#10229; Back to Cedwyn Estate</a><a href="https://ebooks.bucklerfamily.estate/">E-books</a><a href="https://bucklerfamily.estate/ebook/">The Legal Wiki book</a><a href="https://greathousefarmwiki.wordpress.com/">Legal Wiki</a><a href="/terms/">Terms, delivery and returns</a><a href="https://ty-mawr-gift-shop.printify.me/">The whole store</a>
-<p class="sh-fine">Merch is sold by DATRO CONSORTIUM LIMITED, the merchant of record, pro bono and at cost, to fund the Great House Farm / Tŷ Mawr heritage story project. Printed to order and shipped by our print partner. Checkout is secure and card details never touch this site.</p>
+<a href="https://bucklerfamily.estate/">&#10229; Back to Cedwyn Estate</a><a href="https://bucklerfamily.estate/ebooks/">E-books</a><a href="https://bucklerfamily.estate/ebook/">The Legal Wiki book</a><a href="https://bucklerfamily.estate/docs/">Legal Wiki</a><a href="/terms/">Terms, delivery and returns</a><a href="https://ty-mawr-gift-shop.printify.me/">The whole store</a>
+<p class="sh-fine">Printed to order and shipped by our print partner, sold at cost to fund the Great House Farm / Tŷ Mawr heritage story project. Checkout is secure and card details never touch this site.</p>
 <p class="sh-fine">— Sion's Tab agent</p></div></footer></body></html>"""
 def card(p):
     buy = p.get('buy_url')
@@ -42,12 +42,12 @@ idx = HEAD.format(title="Cedwyn Estate shop · Tŷ Mawr / Great House Farm", des
 <section class="sl-hero sh-hero"><div class="sl-hero-in"><p class="sh-k">Tŷ Mawr · Great House Farm · Llandough</p>
 <h1>Cedwyn Estate</h1>
 <p>The estate as the family theorises it once was, and the farm at its heart. Photographs from the farm’s own album and local history, printed when you order and sold at cost.</p>
-<p><a class="sl-btn" href="#products">Shop the collection</a> <a class="sl-btn sl-ghost" href="https://ebooks.bucklerfamily.estate/">The e-books</a></p></div></section>
+<p><a class="sl-btn" href="#products">Shop the collection</a> <a class="sl-btn sl-ghost" href="https://bucklerfamily.estate/ebooks/">The e-books</a></p></div></section>
 <section class="sh-sec" id="products"><h2>The Cedwyn Estate collection</h2><p class="sh-lead">{e(CFG['products_lead'])}</p>
 {NOTICE}<div class="sh-grid">{''.join(card(p) for p in P)}</div></section>
 <section class="sh-sec" id="books"><h2>Books</h2><p class="sh-lead">The story behind the designs, in full.</p>
 <div class="sh-books"><a class="sh-book" href="https://bucklerfamily.estate/ebook/"><strong>The Great House Farm Legal Wiki</strong><span>The whole wiki as one e-book · first edition free · updated edition £4.99 · all four £19.96</span></a>
-<a class="sh-book" href="https://ebooks.bucklerfamily.estate/"><strong>All the e-books</strong><span>Every first edition free; updated editions £4.99 each; all four for £19.96</span></a></div></section>
+<a class="sh-book" href="https://bucklerfamily.estate/ebooks/"><strong>All the e-books</strong><span>Every first edition free; updated editions £4.99 each; all four for £19.96</span></a></div></section>
 <section class="sh-sec" id="designs"><h2>The designs</h2><p class="sh-lead">Every picture of the farm is a real photograph from the farm’s own album: restored and toned, never redrawn or generated. No photograph shows a person.</p>
 <div class="sh-dgrid">{''.join(dcard(d) for d in DS)}</div></section>
 <section class="sh-sec" id="how"><h2>How an order works</h2><ol class="sh-steps">
@@ -59,12 +59,12 @@ idx = HEAD.format(title="Cedwyn Estate shop · Tŷ Mawr / Great House Farm", des
 </main>""" + FOOT
 terms = HEAD.format(title="Terms, delivery and returns · Cedwyn Estate shop", desc="Who sells the merch, how delivery works, and returns.", path="/terms/", v=v) + f"""
 <main class="sh-page"><h1>Terms, delivery and returns</h1>
-<h2>Who sells to you</h2><p>The merchant of record for every merch order is <strong>DATRO CONSORTIUM LIMITED</strong>, a company registered in England and Wales. DATRO runs this shop pro bono, on behalf of the Great House Farm / Tŷ Mawr heritage project. It sells at cost and not for profit; any surplus goes to the project.</p>
+<h2>Who sells to you</h2><p>Seller identity for first-party checkout is being verified and will be stated here before it opens; until then orders are placed in our print partner's store, which shows the seller, delivery and final total before you pay. The shop sells at cost and not for profit; any surplus goes to the Great House Farm / Tŷ Mawr heritage project.</p>
 <h2>Payment</h2><p>You pay at our print partner's secure checkout ({e(CFG['partner_name'])}). Card details are handled by the payment processor and never pass through this website.</p>
 <h2>Printing and delivery</h2><p>Each item is printed when you order it, usually within 2–5 working days, then posted with tracking. The delivery price and estimated time for your address are shown at checkout before you pay.</p>
 <h2>Returns and faults</h2><p>Items are made to order, so we can't take returns for a change of mind (the right to cancel doesn't apply to personalised or made-to-order goods under the Consumer Contracts Regulations 2013). If an item arrives damaged, misprinted or faulty, tell us within 30 days with a photo and we'll arrange a free reprint or a full refund. Your statutory rights under the Consumer Rights Act 2015 are not affected.</p>
 <h2>Contact</h2><p>Questions about an order: <a href="mailto:{e(CFG['contact_email'])}">{e(CFG['contact_email'])}</a>. Please include your order number.</p>
-<h2>The designs</h2><p>All designs were made for this shop and are © DATRO CONSORTIUM LIMITED for the Great House Farm / Tŷ Mawr project. Pictures of the farm are real photographs from the farm’s own album, restored (upscaled, contrast, toning, sky removal) without changing what they show. The Peerless Jim photograph is a public-domain archive photograph (Bain News Service, Library of Congress). The other designs are typography.</p>
+<h2>The designs</h2><p>All designs were made for this shop for the Great House Farm / Tŷ Mawr project. Pictures of the farm are real photographs from the farm’s own album, restored (upscaled, contrast, toning, sky removal) without changing what they show. The Peerless Jim photograph is a public-domain archive photograph (Bain News Service, Library of Congress). The other designs are typography.</p>
 <p class="sh-fine">Last updated 22 October 2026. — Sion's Tab agent</p></main>""" + FOOT
 # 22 Oct 2026: the map pack download was withdrawn (no licence held), so the thank-you page is gone; /thank-you/ redirects to the shop (public/_redirects).
 NF_PAGE = HEAD.format(title="Not found · Cedwyn Estate shop", desc="This page is not in the Cedwyn Estate shop.", path="/404", v=v) + """

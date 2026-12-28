@@ -1,0 +1,333 @@
+{
+ "webapp": "shop",
+ "route": "https://bucklerfamily.estate/shop/",
+ "mirror": "https://unclehowell.github.io/cedwyn-shop/",
+ "centre": "public/data/central.json",
+ "centre_built": "2026-11-07T23:47:22Z",
+ "drawn_utc": "2026-12-27T20:58:55Z",
+ "counts": {
+  "entries": 19,
+  "catalogue_records": 3,
+  "products": 16,
+  "products_with_checkout_link": 8,
+  "products_coming_soon": 8
+ },
+ "missing_from_centre": [],
+ "tombstones": [],
+ "entries": [
+  {
+   "id": "EV-0035",
+   "origin": "central-catalogue",
+   "payload": {
+    "id": "EV-0035",
+    "kind": "evidence",
+    "title": "Western Mail: “City wants common for play-field” — Leckwith Common inquiry (Mrs Mary Doreen Buckler)",
+    "date_display": "7 May 1958 (inquiry 6 May 1958)",
+    "date_sort": "1958-05-07",
+    "status": "PENDING",
+    "page": "/research/evidence/ev-0035-western-mail-1958-leckwith-common-hearing/"
+   },
+   "sha256": "835ab43d8c6348b507ae9b2e1cc55563f0254c6a21842f9acb83f1a107e6e5f8"
+  },
+  {
+   "id": "EV-0227",
+   "origin": "central-catalogue",
+   "payload": {
+    "id": "EV-0227",
+    "kind": "evidence",
+    "title": "Cardiff Times: John Williams “of Llandough Farm”, guest at the Bute rent audit dinner; tenant since 1855",
+    "date_display": "16 July 1904",
+    "date_sort": "1904-07-16",
+    "status": "HELD (public online copy).",
+    "page": "https://research.bucklerfamily.estate/evidence/ev-0227-cardiff-times-1904-john-williams-tenancy-since-1855/"
+   },
+   "sha256": "6665d3bc0f0ecfdabf8c35b3055045f57b59d442d8b553f152be8b5082918124"
+  },
+  {
+   "id": "EV-0291",
+   "origin": "central-catalogue",
+   "payload": {
+    "id": "EV-0291",
+    "kind": "evidence",
+    "title": "National Library of Wales, Bute Estate Records: catalogue entries D153/1–8 (Llandough) and D242/1–27, D247/1–69, D258/1–110 (Pwllypant estate, p. Eglwysilan)",
+    "date_display": "D153: 1811–1912 · D242: 1775–1921 · D247: 1723–1895 · D258: 1867–1877 (catalogue dates)",
+    "date_sort": "1811",
+    "status": "HELD (catalogue text, read online 21 Oct 2026); the deeds and the plan on D153/4 SOURCE PENDING",
+    "page": "https://research.bucklerfamily.estate/evidence/ev-0291-nlw-bute-catalogue-d153-llandough-33-acres-great-house-farm-limeworks-and-pwllypant-d242-d247-d258/"
+   },
+   "sha256": "a124d0371610061a611d3e3d80a52c8ae91759173a196699d6bdc5e1e3d2f611"
+  },
+  {
+   "id": "SHOP-tee-farmhouse",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "tee-farmhouse",
+    "title": "Cedwyn Estate · Tŷ Mawr Farmhouse T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339691?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-tee-farmhouse.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "523da04bb6b7f7364021a73ae01e1f590808fb764959a1d10d6c96cba85c6151"
+  },
+  {
+   "id": "SHOP-tee-cofiwch",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "tee-cofiwch",
+    "title": "Cedwyn Estate · Cofiwch Dŷ Mawr T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339699?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-tee-cofiwch.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "49e3a6cfaf914c896e0a945f158c5face828907a5df5d7223f34b00fab6fb4c2"
+  },
+  {
+   "id": "SHOP-tee-roots",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "tee-roots",
+    "title": "Cedwyn Estate · Our Roots Run Deep T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339700?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-tee-roots.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "c306bbe3b2f1e0824e7fd336c2c3d26ee3d1bbbaff597fd38ff55adb476afaae"
+  },
+  {
+   "id": "SHOP-tee-owl",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "tee-owl",
+    "title": "Cedwyn Estate · Croeso i Dŷ Mawr Porch T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339702?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-tee-porch.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "9c13983ee5ccf83b6ef0569873940dcd91c9c4c3bbc9c4cff08492dc12f01b12"
+  },
+  {
+   "id": "SHOP-hoodie-emblem",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "hoodie-emblem",
+    "title": "Cedwyn Estate · Tŷ Mawr Emblem Hoodie",
+    "kind": "Hoodie",
+    "price_gbp": 40.99,
+    "price_is_from": false,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339706?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-hoodie-emblem.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "a75ece48fd6800a8fde802e339e70caf613ddc7d1b1863982a6d7825219eafe6"
+  },
+  {
+   "id": "SHOP-mug-emblem",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "mug-emblem",
+    "title": "Cedwyn Estate · Tŷ Mawr Black Mug",
+    "kind": "Mug",
+    "price_gbp": 14.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339711?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-mug-emblem.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "ebbf073878d5ebf9cfd6fba694a1baaa2f96ba4758e5a96aca83d4b5243628d4"
+  },
+  {
+   "id": "SHOP-poster-vale",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "poster-vale",
+    "title": "Cedwyn Estate · Tŷ Mawr Album Poster",
+    "kind": "Poster",
+    "price_gbp": 17.99,
+    "price_is_from": true,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339720?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-poster-vale.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "5acfad692fc5377235aa251374916640b57b89ffcfecfa979e581b4b591ad75a"
+  },
+  {
+   "id": "SHOP-sticker-badge",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "sticker-badge",
+    "title": "Cedwyn Estate · Tŷ Mawr Badge Sticker",
+    "kind": "Sticker",
+    "price_gbp": 3.99,
+    "price_is_from": false,
+    "checkout_url": "https://ty-mawr-gift-shop.printify.me/product/33339723?utm_source=bucklerfamily.estate/shop&utm_medium=storefront&utm_campaign=merch",
+    "status": "checkout-link",
+    "image": "/img/p-sticker-badge.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "4bb1e3279c5681a6e8b6a60f8471d893f5778c6997d55c36cc089eb7ea0472eb"
+  },
+  {
+   "id": "SHOP-marconi-poster",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "marconi-poster",
+    "title": "Wireless Across the Sea: Lavernock 1897 Poster",
+    "kind": "Poster",
+    "price_gbp": 17.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-marconi-poster.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "c312f73bf42c78e366042a3c3404c26ad440b77f62e3552088c921a9df4190bb"
+  },
+  {
+   "id": "SHOP-marconi-tee",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "marconi-tee",
+    "title": "Wireless Across the Sea: Lavernock 1897 T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-marconi-tee.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "a768a281f528ab46e4f4453866513786db124706a6807c2d49ec890ea7c8a8b9"
+  },
+  {
+   "id": "SHOP-marconi-mug",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "marconi-mug",
+    "title": "Wireless Across the Sea: Lavernock 1897 Mug",
+    "kind": "Mug",
+    "price_gbp": 14.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-marconi-mug.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "0b53590881f579f650f81b9112ab7d3aad3ce9f7ed50f8907fe63bad632bed29"
+  },
+  {
+   "id": "SHOP-marconi-tote",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "marconi-tote",
+    "title": "Wireless Across the Sea: Lavernock 1897 Tote Bag",
+    "kind": "Tote bag",
+    "price_gbp": 17.99,
+    "price_is_from": false,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-marconi-tote.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "0ad575bc03b462b9438ac294181391da6d0e9e98321302ee71a970b87a2cb4fd"
+  },
+  {
+   "id": "SHOP-driscoll-poster",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "driscoll-poster",
+    "title": "Peerless Jim Driscoll Archive Photo Poster",
+    "kind": "Poster",
+    "price_gbp": 17.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-driscoll-poster.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "54cd49b9276887106e5cfad51681bf34571efc0d1748bdebb1c77287ce049631"
+  },
+  {
+   "id": "SHOP-driscoll-tee",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "driscoll-tee",
+    "title": "Peerless Jim T-shirt",
+    "kind": "T-shirt",
+    "price_gbp": 16.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-driscoll-tee.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "1c22951c73bf3ce64d8e2ad744c34eb674e6dca2ce027561501dbca841e10e47"
+  },
+  {
+   "id": "SHOP-driscoll-mug",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "driscoll-mug",
+    "title": "Peerless Jim Mug",
+    "kind": "Mug",
+    "price_gbp": 14.99,
+    "price_is_from": true,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-driscoll-mug.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "37c35ea1ce4e0f1912ef60af45c6924a626a2faffe83da3e096ccdd5d6249b1d"
+  },
+  {
+   "id": "SHOP-driscoll-tote",
+   "origin": "cedwyn-shop",
+   "payload": {
+    "id": "driscoll-tote",
+    "title": "Peerless Jim Driscoll Archive Photo Tote Bag",
+    "kind": "Tote bag",
+    "price_gbp": 17.99,
+    "price_is_from": false,
+    "checkout_url": null,
+    "status": "coming-soon",
+    "image": "/img/p-driscoll-tote.png?v=png3",
+    "artwork_id": null,
+    "catalogue_ids": []
+   },
+   "sha256": "351756762ece17f302bc0cad0e3d670867ed29f6d90b891590333afedb3c832f"
+  }
+ ]
+}
