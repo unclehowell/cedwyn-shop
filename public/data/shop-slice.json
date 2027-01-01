@@ -2,9 +2,9 @@
  "webapp": "shop",
  "route": "https://bucklerfamily.estate/shop/",
  "mirror": "https://unclehowell.github.io/cedwyn-shop/",
- "centre": "public/data/central.json",
- "centre_built": "2026-11-07T23:47:22Z",
- "drawn_utc": "2026-12-27T20:58:55Z",
+ "centre": "https://unclehowell.github.io/cedwyn-catalogue/mirror/mirror.json",
+ "centre_built": "2026-12-21T02:56:05.050661+00:00",
+ "drawn_utc": "2027-01-01T10:58:52Z",
  "counts": {
   "entries": 19,
   "catalogue_records": 3,
@@ -20,42 +20,48 @@
    "origin": "central-catalogue",
    "payload": {
     "id": "EV-0035",
+    "db": "catalogue",
     "kind": "evidence",
     "title": "Western Mail: “City wants common for play-field” — Leckwith Common inquiry (Mrs Mary Doreen Buckler)",
-    "date_display": "7 May 1958 (inquiry 6 May 1958)",
-    "date_sort": "1958-05-07",
-    "status": "PENDING",
+    "date": "7 May 1958 (inquiry 6 May 1958)",
+    "holder": "Western Mail, Wednesday 7 May 1958, p.7 (British Newspaper Archive). Related file: TNA BD 11/3775.",
+    "summary": null,
+    "body": null,
     "page": "/research/evidence/ev-0035-western-mail-1958-leckwith-common-hearing/"
    },
-   "sha256": "835ab43d8c6348b507ae9b2e1cc55563f0254c6a21842f9acb83f1a107e6e5f8"
+   "sha256": "023b2567ec5e8d178d594a48930c509b1f8bb567f3d5e1a9e051416eadd11b0d"
   },
   {
    "id": "EV-0227",
    "origin": "central-catalogue",
    "payload": {
     "id": "EV-0227",
+    "db": "catalogue",
     "kind": "evidence",
     "title": "Cardiff Times: John Williams “of Llandough Farm”, guest at the Bute rent audit dinner; tenant since 1855",
-    "date_display": "16 July 1904",
-    "date_sort": "1904-07-16",
-    "status": "HELD (public online copy).",
+    "date": "16 July 1904",
+    "holder": "Cardiff Times, 16 July 1904, p.1. Welsh Newspapers Online (National Library of Wales): article.",
+    "summary": null,
+    "body": null,
     "page": "https://research.bucklerfamily.estate/evidence/ev-0227-cardiff-times-1904-john-williams-tenancy-since-1855/"
    },
-   "sha256": "6665d3bc0f0ecfdabf8c35b3055045f57b59d442d8b553f152be8b5082918124"
+   "sha256": "60de2b56ccebeb596e1aed996c119d9ca0be15298326b3fcefc4ba84136d00f9"
   },
   {
    "id": "EV-0291",
    "origin": "central-catalogue",
    "payload": {
     "id": "EV-0291",
+    "db": "catalogue",
     "kind": "evidence",
     "title": "National Library of Wales, Bute Estate Records: catalogue entries D153/1–8 (Llandough) and D242/1–27, D247/1–69, D258/1–110 (Pwllypant estate, p. Eglwysilan)",
-    "date_display": "D153: 1811–1912 · D242: 1775–1921 · D247: 1723–1895 · D258: 1867–1877 (catalogue dates)",
-    "date_sort": "1811",
-    "status": "HELD (catalogue text, read online 21 Oct 2026); the deeds and the plan on D153/4 SOURCE PENDING",
+    "date": "D153: 1811–1912 · D242: 1775–1921 · D247: 1723–1895 · D258: 1867–1877 (catalogue dates)",
+    "holder": "Llyfrgell Genedlaethol Cymru = The National Library of Wales, Bute Estate Records (GB 0210 BUTE): D153/1-8 · Pwllypant estate, D 242-259 · D242/1-27 · D247/1-69 · D258/1-110",
+    "summary": null,
+    "body": null,
     "page": "https://research.bucklerfamily.estate/evidence/ev-0291-nlw-bute-catalogue-d153-llandough-33-acres-great-house-farm-limeworks-and-pwllypant-d242-d247-d258/"
    },
-   "sha256": "a124d0371610061a611d3e3d80a52c8ae91759173a196699d6bdc5e1e3d2f611"
+   "sha256": "b02413dd73b427ce1efa592044fa2f18847d8f5fc7b9f368e02be8d89c90f5d3"
   },
   {
    "id": "SHOP-tee-farmhouse",

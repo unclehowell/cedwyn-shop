@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build shop.bucklerfamily.estate (static). Reads ../products.json + ../designs.json, writes public/index.html, terms/, designs/.
-Rules gate: banned words + privacy grep run on every page before writing. — Sion's Tab agent"""
+Rules gate: banned words + privacy grep run on every page before writing."""
 import json, re, html, sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent; PUB = HERE/'public'; M = HERE.parent
 P = json.load(open(M/'products.json')); DS = json.load(open(M/'designs.json')); CFG = json.load(open(M/'shop.json'))
@@ -19,7 +19,7 @@ HEAD = """<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta na
 FOOT = """<footer class="sl-foot"><div class="sl-foot-in"><a class="sl-foot-title" href="/">Cedwyn Estate shop · Tŷ Mawr / Great House Farm</a>
 <a href="https://bucklerfamily.estate/">&#10229; Back to Cedwyn Estate</a><a href="https://bucklerfamily.estate/ebooks/">E-books</a><a href="https://bucklerfamily.estate/ebook/">The Legal Wiki book</a><a href="https://bucklerfamily.estate/docs/">Legal Wiki</a><a href="/terms/">Terms, delivery and returns</a><a href="https://ty-mawr-gift-shop.printify.me/">The whole store</a>
 <p class="sh-fine">Printed to order and shipped by our print partner, sold at cost to fund the Great House Farm / Tŷ Mawr heritage story project. Checkout is secure and card details never touch this site.</p>
-<p class="sh-fine">— Sion's Tab agent</p></div></footer></body></html>"""
+</div></footer></body></html>"""
 def card(p):
     buy = p.get('buy_url')
     pr = p['price_label'] if p.get('price_label') else ('from ' if (p.get('price_usd_max') or 0) > p['price_usd'] else '') + f"£{p['price_usd']:.2f}"
@@ -65,7 +65,7 @@ terms = HEAD.format(title="Terms, delivery and returns · Cedwyn Estate shop", d
 <h2>Returns and faults</h2><p>Items are made to order, so we can't take returns for a change of mind (the right to cancel doesn't apply to personalised or made-to-order goods under the Consumer Contracts Regulations 2013). If an item arrives damaged, misprinted or faulty, tell us within 30 days with a photo and we'll arrange a free reprint or a full refund. Your statutory rights under the Consumer Rights Act 2015 are not affected.</p>
 <h2>Contact</h2><p>Questions about an order: <a href="mailto:{e(CFG['contact_email'])}">{e(CFG['contact_email'])}</a>. Please include your order number.</p>
 <h2>The designs</h2><p>All designs were made for this shop for the Great House Farm / Tŷ Mawr project. Pictures of the farm are real photographs from the farm’s own album, restored (upscaled, contrast, toning, sky removal) without changing what they show. The Peerless Jim photograph is a public-domain archive photograph (Bain News Service, Library of Congress). The other designs are typography.</p>
-<p class="sh-fine">Last updated 22 October 2026. — Sion's Tab agent</p></main>""" + FOOT
+<p class="sh-fine">Last updated 22 October 2026.</p></main>""" + FOOT
 # 22 Oct 2026: the map pack download was withdrawn (no licence held), so the thank-you page is gone; /thank-you/ redirects to the shop (public/_redirects).
 NF_PAGE = HEAD.format(title="Not found · Cedwyn Estate shop", desc="This page is not in the Cedwyn Estate shop.", path="/404", v=v) + """
 <main class="sh-page"><h1>Not found</h1><p>This item or page is not in the shop.</p>
