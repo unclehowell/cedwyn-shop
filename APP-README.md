@@ -4,6 +4,7 @@ The Tŷ Mawr / Great House Farm gift shop: a static storefront in the house styl
 
 - Current pages: `public/index.html`, `public/quotes/index.html`, `public/terms/index.html`, `public/404.html`.
 - Catalogue slice: `public/data/shop-slice.json`, built by `python3 tools/build_slice.py` from the central catalogue mirror. Never hand-edit it.
+- Spiderweb provenance: `public/data/shop-spiderweb.json`, `public/data/shop-spiderweb-graph.json` and the `/quotes/` check section, built by `CEDWYN_SPIDERWEB_KEY=... python3 tools/build_spiderweb.py`. Key stays in the environment; never commit it or expose it to the browser.
 - Mirror: `tools/build_mirror.py` builds the GitHub Pages fallback.
 - Version: `.version`. Release history: `CHANGELOG.md`.
 - Legacy build: `build.py` reads `../products.json`, `../designs.json` and `../shop.json` outside this repo and writes an older page. It is kept for history only; do not run it on `main`.

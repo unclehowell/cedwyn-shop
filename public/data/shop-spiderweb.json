@@ -1,0 +1,293 @@
+{
+ "webapp": "shop",
+ "source": "https://cedwyn-spiderweb-dev.righteous.workers.dev/",
+ "api_version": "13.0.0",
+ "generated": "2027-01-02",
+ "drawn_utc": "2027-01-02T19:34:15Z",
+ "discipline": "Suspected, not alleged. Witnessed/suspected/unproved labelled. No fraud/concealment finding against any named person/body.",
+ "graph_file": "shop-spiderweb-graph.json",
+ "counts": {
+  "nodes_total": 149,
+  "edges_total": 187,
+  "nodes_kept": 31,
+  "edges_kept": 32,
+  "quoted_records": 3,
+  "quoted_records_in_graph": 1,
+  "settling_records": 5,
+  "open_gaps": 4
+ },
+ "quoted_records": [
+  {
+   "id": "EV-0035",
+   "catalogue_url": "https://bucklerfamily.estate/catalogue/?id=EV-0035",
+   "evidence_url": "/research/evidence/ev-0035-western-mail-1958-leckwith-common-hearing/",
+   "in_graph": true,
+   "node": {
+    "id": "ev-0035",
+    "type": "record",
+    "label": "EV-0035",
+    "detail": "Mary Williams 7 May 1958",
+    "evidence": "witnessed",
+    "source": "https://bucklerfamily.estate/catalogue/?id=EV-0035"
+   },
+   "edges": [
+    {
+     "source_id": "ev-0035",
+     "target_id": "mary-williams",
+     "relation": "statement",
+     "evidence": "witnessed"
+    }
+   ]
+  },
+  {
+   "id": "EV-0227",
+   "catalogue_url": "https://bucklerfamily.estate/catalogue/?id=EV-0227",
+   "evidence_url": "https://research.bucklerfamily.estate/evidence/ev-0227-cardiff-times-1904-john-williams-tenancy-since-1855/",
+   "in_graph": false
+  },
+  {
+   "id": "EV-0291",
+   "catalogue_url": "https://bucklerfamily.estate/catalogue/?id=EV-0291",
+   "evidence_url": "https://research.bucklerfamily.estate/evidence/ev-0291-nlw-bute-catalogue-d153-llandough-33-acres-great-house-farm-limeworks-and-pwllypant-d242-d247-d258/",
+   "in_graph": false
+  }
+ ],
+ "paths": [
+  {
+   "from": "ev-0035",
+   "to": "great-house",
+   "steps": [
+    {
+     "id": "ev-0035",
+     "via": null
+    },
+    {
+     "id": "mary-williams",
+     "via": {
+      "relation": "statement",
+      "evidence": "witnessed",
+      "source": ""
+     }
+    },
+    {
+     "id": "parcel-a",
+     "via": {
+      "relation": "occupier; freehold unproved",
+      "evidence": "unproved",
+      "source": "1928 receipt not held"
+     }
+    },
+    {
+     "id": "great-house",
+     "via": {
+      "relation": "part of estate inquiry",
+      "evidence": "unproved",
+      "source": "parcel register"
+     }
+    }
+   ]
+  },
+  {
+   "from": "parcel-a",
+   "to": "inst-hmlr",
+   "steps": [
+    {
+     "id": "parcel-a",
+     "via": null
+    },
+    {
+     "id": "inst-hmlr",
+     "via": {
+      "relation": "WA240304 23 Feb 1983",
+      "evidence": "witnessed",
+      "source": "project records"
+     }
+    }
+   ]
+  },
+  {
+   "from": "ev1939",
+   "to": "ev1987",
+   "steps": [
+    {
+     "id": "ev1939",
+     "via": null
+    },
+    {
+     "id": "parcel-b",
+     "via": {
+      "relation": "depicts",
+      "evidence": "unproved",
+      "source": ""
+     }
+    },
+    {
+     "id": "great-house",
+     "via": {
+      "relation": "part of estate inquiry",
+      "evidence": "unproved",
+      "source": "parcel register"
+     }
+    },
+    {
+     "id": "parcel-a",
+     "via": {
+      "relation": "part of estate inquiry",
+      "evidence": "unproved",
+      "source": "parcel register"
+     }
+    },
+    {
+     "id": "bp-properties",
+     "via": {
+      "relation": "1987 possession; title authority unproved",
+      "evidence": "suspected",
+      "source": "BP v Buckler 1987"
+     }
+    },
+    {
+     "id": "ev1987",
+     "via": {
+      "relation": "litigant",
+      "evidence": "suspected",
+      "source": ""
+     }
+    }
+   ]
+  }
+ ],
+ "settling_records": [
+  {
+   "id": "ev1916",
+   "label": "1916 plan / tenancy",
+   "detail": "Settling record #1 for Parcel A clock/tenancy reality.",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology",
+   "edges": [
+    {
+     "source_id": "ev1916",
+     "target_id": "parcel-a",
+     "relation": "settling record",
+     "evidence": "unproved"
+    }
+   ]
+  },
+  {
+   "id": "ev1928",
+   "label": "1928 Mary Williams transfer/receipt",
+   "detail": "Receipt not held; Alfred d.1927.",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology",
+   "edges": [
+    {
+     "source_id": "ev1928",
+     "target_id": "mary-williams",
+     "relation": "transfer sought",
+     "evidence": "unproved"
+    }
+   ]
+  },
+  {
+   "id": "ev1877",
+   "label": "c.1877 Thomas→Williams instrument",
+   "detail": "No holder has produced instrument/clause/rent line; 39 routes, 0 instruments.",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology",
+   "edges": [
+    {
+     "source_id": "ev1877",
+     "target_id": "parcel-a",
+     "relation": "missing instrument",
+     "evidence": "unproved"
+    }
+   ]
+  },
+  {
+   "id": "ev1939",
+   "label": "1939 WGR agreement (Parcel B only)",
+   "detail": "5.30ac, 8s/month from 1 Mar 1939; farmhouse not depicted; execution/witness disputed.",
+   "evidence": "suspected",
+   "source": "catalogue/project chronology",
+   "edges": [
+    {
+     "source_id": "ev1939",
+     "target_id": "parcel-b",
+     "relation": "depicts",
+     "evidence": "unproved"
+    }
+   ]
+  },
+  {
+   "id": "ev1987",
+   "label": "BP v Buckler 1987",
+   "detail": "Possession awarded; Parcel A secretly registered/merged is owner suspected account.",
+   "evidence": "suspected",
+   "source": "catalogue/project chronology",
+   "edges": [
+    {
+     "source_id": "ev1987",
+     "target_id": "bp-properties",
+     "relation": "litigant",
+     "evidence": "suspected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "id": "parcel-a",
+   "label": "Parcel A — farmhouse parcel",
+   "evidence": "unproved",
+   "question": "What record settles: c.7.2–7.3 acres estimated red outline; farmhouse/garden. Root-title chain incomplete.",
+   "source": "catalogue/parcel books; 1939 B-only distinction"
+  },
+  {
+   "id": "parcel-a1",
+   "label": "Parcel A1 — woodland",
+   "evidence": "unproved",
+   "question": "What record settles: Woodland parcel; 1955 authority unexplained.",
+   "source": "project parcel register"
+  },
+  {
+   "id": "mary-williams",
+   "label": "Mary Williams / Buckler",
+   "evidence": "witnessed",
+   "question": "What record settles: 1928 occupation continuity high; freehold transfer unproved; d. 26 Mar 1983. 1958 playing-fields statement EV-0035.",
+   "source": "catalogue/project records"
+  },
+  {
+   "id": "john-williams-3",
+   "label": "John Williams III",
+   "evidence": "unproved",
+   "question": "What record settles: Early 50s in 1939; signature mismatch vs heirlooms suspected.",
+   "source": "catalogue/project records"
+  }
+ ],
+ "theme_checks": {
+  "Lavernock": 0,
+  "Marconi": 0,
+  "Driscoll": 0,
+  "Wireless": 0,
+  "Peerless": 0,
+  "limeworks": 0
+ },
+ "product_links": {
+  "products": 16,
+  "with_catalogue_ids": 0
+ },
+ "coverage_gaps": {
+  "records_missing_from_graph": [
+   "EV-0227",
+   "EV-0291"
+  ]
+ },
+ "anomalies": [
+  "Great House node evidence is witnessed; the 1988 demolition edge evidence is unproved.",
+  "The Great House node source links Coflein site 15342 while the node text cites NPRN 20182; shown as recorded, not resolved."
+ ],
+ "patterns": {
+  "checked": 11,
+  "relevant_to_shop": 0,
+  "note": "Cross-institution response patterns only; none tied to the shop slice, so not shown on the shop page."
+ }
+}
