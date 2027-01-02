@@ -6,6 +6,7 @@ Gift Shop & Marketplace webapp (split from unclehowell/cedwyn merch).
 
 - Public static files are in `public/`. Main page: `public/index.html`.
 - Catalogue slice: `public/data/shop-slice.json`, built by `python3 tools/build_slice.py` from the central catalogue mirror. Never hand-edit it.
+- Spiderweb provenance: `public/data/shop-spiderweb.json`, `public/data/shop-spiderweb-graph.json` and the `/quotes/` provenance section are built by `CEDWYN_SPIDERWEB_KEY=... python3 tools/build_spiderweb.py`. The key comes from the environment only; never commit it or put it in client code. Never hand-edit the generated data or the block between the `spiderweb` markers in `public/quotes/index.html`.
 - Mirror builder: `tools/build_mirror.py` (for `https://unclehowell.github.io/cedwyn-shop/`).
 - Legacy: `build.py` reads `../products.json`, `../designs.json` and `../shop.json` outside this repo and writes an older page. Do not run it on `main`.
 

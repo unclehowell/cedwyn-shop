@@ -1,0 +1,441 @@
+{
+ "webapp": "shop",
+ "source": "https://cedwyn-spiderweb-dev.righteous.workers.dev/",
+ "api_version": "13.0.0",
+ "generated": "2027-01-02",
+ "drawn_utc": "2027-01-02T19:34:15Z",
+ "counts": {
+  "nodes": 31,
+  "edges": 32
+ },
+ "nodes": [
+  {
+   "id": "great-house",
+   "type": "place",
+   "label": "Great House Farm / Tŷ Mawr, Llandough",
+   "evidence": "witnessed",
+   "source": "https://coflein.gov.uk/en/site/15342/ (separate 15342; Great House NPRN20182 in project records)"
+  },
+  {
+   "id": "llandough",
+   "type": "place",
+   "label": "Llandough, Cardiff",
+   "evidence": "witnessed",
+   "source": "project catalogue"
+  },
+  {
+   "id": "leckwith",
+   "type": "place",
+   "label": "Leckwith",
+   "evidence": "witnessed",
+   "source": "project catalogue"
+  },
+  {
+   "id": "cardiff",
+   "type": "place",
+   "label": "Cardiff",
+   "evidence": "witnessed",
+   "source": ""
+  },
+  {
+   "id": "parcel-a",
+   "type": "parcel",
+   "label": "Parcel A — farmhouse parcel",
+   "evidence": "unproved",
+   "source": "catalogue/parcel books; 1939 B-only distinction"
+  },
+  {
+   "id": "parcel-b",
+   "type": "parcel",
+   "label": "Parcel B — pink 1939 land",
+   "evidence": "witnessed",
+   "source": "Glamorgan DBDT/123/7 (catalogue)"
+  },
+  {
+   "id": "parcel-a1",
+   "type": "parcel",
+   "label": "Parcel A1 — woodland",
+   "evidence": "unproved",
+   "source": "project parcel register"
+  },
+  {
+   "id": "parcel-c",
+   "type": "parcel",
+   "label": "Parcel C — VG41",
+   "evidence": "witnessed",
+   "source": "Commons register/project records"
+  },
+  {
+   "id": "leckwith-common",
+   "type": "parcel",
+   "label": "Leckwith Common",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0038"
+  },
+  {
+   "id": "wgr-00342092",
+   "type": "company",
+   "label": "Western Ground Rents Ltd 00342092",
+   "evidence": "witnessed",
+   "source": "Companies House 00342092; TNA BT31"
+  },
+  {
+   "id": "wgr-09760885",
+   "type": "company",
+   "label": "Western Ground Rents namesake 09760885 — NOT estate company",
+   "evidence": "witnessed",
+   "source": "Companies House 09760885"
+  },
+  {
+   "id": "mountjoy-co",
+   "type": "company",
+   "label": "Mountjoy Ltd",
+   "evidence": "witnessed",
+   "source": "Glamorgan D696/2 https://canfod.glamarchives.gov.uk/en/records/D696/2"
+  },
+  {
+   "id": "bp-properties",
+   "type": "company",
+   "label": "BP Properties / BP companies",
+   "evidence": "unproved",
+   "source": "court/title project records"
+  },
+  {
+   "id": "ideal-homes",
+   "type": "company",
+   "label": "Ideal Homes",
+   "evidence": "witnessed",
+   "source": "title project records"
+  },
+  {
+   "id": "bute-estate",
+   "type": "company",
+   "label": "Bute Estate / Marquess of Bute",
+   "evidence": "witnessed",
+   "source": "NLW Bute D95/32-6"
+  },
+  {
+   "id": "cardiff-corp",
+   "type": "company",
+   "label": "Cardiff Corporation (historic)",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0035"
+  },
+  {
+   "id": "john-williams-1",
+   "type": "person",
+   "label": "John Williams I",
+   "evidence": "witnessed",
+   "source": "catalogue/project records"
+  },
+  {
+   "id": "john-williams-3",
+   "type": "person",
+   "label": "John Williams III",
+   "evidence": "unproved",
+   "source": "catalogue/project records"
+  },
+  {
+   "id": "mary-williams",
+   "type": "person",
+   "label": "Mary Williams / Buckler",
+   "evidence": "witnessed",
+   "source": "catalogue/project records"
+  },
+  {
+   "id": "daniel-thomas",
+   "type": "person",
+   "label": "Daniel Thomas (d. 9 Dec 1887, aged 81)",
+   "evidence": "witnessed",
+   "source": "catalogue/project records"
+  },
+  {
+   "id": "ev-0035",
+   "type": "record",
+   "label": "EV-0035",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0035"
+  },
+  {
+   "id": "ev-0038",
+   "type": "record",
+   "label": "EV-0038",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0038"
+  },
+  {
+   "id": "ev-0287",
+   "type": "record",
+   "label": "EV-0287",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0287"
+  },
+  {
+   "id": "ev1939",
+   "type": "event",
+   "label": "1939 WGR agreement (Parcel B only)",
+   "evidence": "suspected",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1955",
+   "type": "event",
+   "label": "1955 possession Order 14",
+   "evidence": "witnessed",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1987",
+   "type": "event",
+   "label": "BP v Buckler 1987",
+   "evidence": "suspected",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1988",
+   "type": "event",
+   "label": "1988 demolition / enforcement",
+   "evidence": "witnessed",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1877",
+   "type": "event",
+   "label": "c.1877 Thomas→Williams instrument",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1916",
+   "type": "event",
+   "label": "1916 plan / tenancy",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "ev1928",
+   "type": "event",
+   "label": "1928 Mary Williams transfer/receipt",
+   "evidence": "unproved",
+   "source": "catalogue/project chronology"
+  },
+  {
+   "id": "inst-hmlr",
+   "type": "institution",
+   "label": "HM Land Registry",
+   "evidence": "witnessed",
+   "source": "court register 2 Jan 2027; witnessed statement W18-INST-16-hmlr"
+  }
+ ],
+ "edges": [
+  {
+   "source_id": "parcel-a",
+   "target_id": "great-house",
+   "relation": "part of estate inquiry",
+   "evidence": "unproved",
+   "source": "parcel register"
+  },
+  {
+   "source_id": "parcel-b",
+   "target_id": "great-house",
+   "relation": "part of estate inquiry",
+   "evidence": "unproved",
+   "source": "parcel register"
+  },
+  {
+   "source_id": "parcel-a1",
+   "target_id": "great-house",
+   "relation": "part of estate inquiry",
+   "evidence": "unproved",
+   "source": "parcel register"
+  },
+  {
+   "source_id": "parcel-c",
+   "target_id": "great-house",
+   "relation": "part of estate inquiry",
+   "evidence": "unproved",
+   "source": "parcel register"
+  },
+  {
+   "source_id": "great-house",
+   "target_id": "llandough",
+   "relation": "located in",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "llandough",
+   "target_id": "cardiff",
+   "relation": "near",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "leckwith-common",
+   "target_id": "leckwith",
+   "relation": "located in",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "wgr-00342092",
+   "target_id": "parcel-b",
+   "relation": "1939 agreement party (Parcel B only)",
+   "evidence": "witnessed",
+   "source": "DBDT/123/7"
+  },
+  {
+   "source_id": "wgr-00342092",
+   "target_id": "parcel-a",
+   "relation": "suspected authority — unproved",
+   "evidence": "suspected",
+   "source": "owner theory; settling: 1916 plan, 1955 order/plan"
+  },
+  {
+   "source_id": "mountjoy-co",
+   "target_id": "wgr-00342092",
+   "relation": "surrender 1944 D696/2",
+   "evidence": "witnessed",
+   "source": "D696/2"
+  },
+  {
+   "source_id": "bute-estate",
+   "target_id": "mountjoy-co",
+   "relation": "leaseholds 1938",
+   "evidence": "unproved",
+   "source": "D696 contents unread"
+  },
+  {
+   "source_id": "bp-properties",
+   "target_id": "parcel-a",
+   "relation": "1987 possession; title authority unproved",
+   "evidence": "suspected",
+   "source": "BP v Buckler 1987"
+  },
+  {
+   "source_id": "bp-properties",
+   "target_id": "ideal-homes",
+   "relation": "WA735527 1993",
+   "evidence": "witnessed",
+   "source": "title records"
+  },
+  {
+   "source_id": "cardiff-corp",
+   "target_id": "leckwith-common",
+   "relation": "CPO 1958",
+   "evidence": "witnessed",
+   "source": "https://bucklerfamily.estate/catalogue/?id=EV-0038"
+  },
+  {
+   "source_id": "mary-williams",
+   "target_id": "parcel-a",
+   "relation": "occupier; freehold unproved",
+   "evidence": "unproved",
+   "source": "1928 receipt not held"
+  },
+  {
+   "source_id": "john-williams-3",
+   "target_id": "parcel-b",
+   "relation": "1939 signature disputed",
+   "evidence": "suspected",
+   "source": "heirloom comparison"
+  },
+  {
+   "source_id": "daniel-thomas",
+   "target_id": "parcel-a",
+   "relation": "1877 instrument sought — none produced",
+   "evidence": "unproved",
+   "source": "39-route audit: 0 instruments"
+  },
+  {
+   "source_id": "ev-0035",
+   "target_id": "mary-williams",
+   "relation": "statement",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "ev-0038",
+   "target_id": "leckwith-common",
+   "relation": "record",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "ev-0287",
+   "target_id": "leckwith-common",
+   "relation": "record",
+   "evidence": "witnessed"
+  },
+  {
+   "source_id": "ev1939",
+   "target_id": "parcel-b",
+   "relation": "depicts",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1955",
+   "target_id": "parcel-a",
+   "relation": "reached beyond B",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1955",
+   "target_id": "parcel-a1",
+   "relation": "authority unexplained",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1955",
+   "target_id": "parcel-c",
+   "relation": "authority unexplained",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1987",
+   "target_id": "bp-properties",
+   "relation": "litigant",
+   "evidence": "suspected"
+  },
+  {
+   "source_id": "ev1988",
+   "target_id": "great-house",
+   "relation": "demolished",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1877",
+   "target_id": "parcel-a",
+   "relation": "missing instrument",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1916",
+   "target_id": "parcel-a",
+   "relation": "settling record",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "ev1928",
+   "target_id": "mary-williams",
+   "relation": "transfer sought",
+   "evidence": "unproved"
+  },
+  {
+   "source_id": "inst-hmlr",
+   "target_id": "great-house",
+   "relation": "records/answers sought re estate",
+   "evidence": "witnessed",
+   "source": "court register"
+  },
+  {
+   "source_id": "inst-hmlr",
+   "target_id": "parcel-a",
+   "relation": "WA240304 23 Feb 1983",
+   "evidence": "witnessed",
+   "source": "project records"
+  },
+  {
+   "source_id": "inst-hmlr",
+   "target_id": "parcel-b",
+   "relation": "WA231076 30 Nov 1982",
+   "evidence": "witnessed",
+   "source": "project records"
+  }
+ ]
+}

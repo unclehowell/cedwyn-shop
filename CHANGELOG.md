@@ -1,5 +1,16 @@
 # Changelog — Cedwyn Estate shop
 
+## [0.1.4] - 2027-01-02
+
+### Added
+- `tools/build_spiderweb.py` builds `public/data/shop-spiderweb.json`, `public/data/shop-spiderweb-graph.json` (filtered sourced nodes and edges) and the quotes-page provenance section from the Cedwyn Spiderweb API (v13.0.0, 2 Jan 2027: 149 nodes, 187 edges). The key comes from the environment only; it is never committed or sent to the browser.
+- `/quotes/` now shows a Spiderweb check: sourced nodes and edges for the three cited records, settling records (`ev1916`, `ev1928`, `ev1877`, `ev1939`, `ev1987`), open gaps, paths checked, and evidence labels kept as witnessed, suspected or unproved. Suspected is not alleged.
+
+### Changed
+- Surfaced coverage gaps: `EV-0227` and `EV-0291` have no graph node; 0 of 16 products carry a `catalogue_ids` link; no graph node matched Lavernock, Marconi, Driscoll, Wireless, Peerless or limeworks. No product claim or link was changed.
+- Recorded graph anomalies without resolving them: the Great House node evidence is `witnessed` while the 1988 demolition edge is `unproved`; its source link cites Coflein 15342 while its text cites NPRN 20182.
+- Checked patterns: 11 cross-institution response patterns; none tied to the shop slice, so none shown on the shop page. Slice rebuild check against the live mirror showed no changes; `shop-slice.json` is unchanged.
+
 ## [0.1.3] - 2027-01-01
 
 ### Fixed
