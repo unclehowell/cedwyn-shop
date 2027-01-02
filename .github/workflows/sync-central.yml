@@ -2,7 +2,6 @@ name: sync-central
 # This webapp's own data store. public/data/central.json holds only the central-catalogue fields the page shows (id, kind,
 # title, date, status, page) for the record IDs cited in the Gift Shop files (public/index.html, public/quotes/index.html, public/terms/index.html), pulled read-only from the central catalogue by
 # tools/sync_central.py. It is derived: never edited by hand. Every 6 hours and on demand; never force-pushes.
-# - Sion's Tab agent
 on:
   schedule:
     - cron: '25 2-23/6 * * *'

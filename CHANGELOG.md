@@ -1,5 +1,15 @@
 # Changelog — Cedwyn Estate shop
 
+## [0.1.3] - 2027-01-01
+
+### Fixed
+- Rebuilt `public/data/shop-slice.json` from the 21 Dec 2026 catalogue mirror. The three cited catalogue records now carry full payloads (`db`, `date`, `holder`, `summary`, `body`). Counts unchanged: 19 entries, 3 catalogue records, 16 products, 8 checkout links, 8 coming soon. No missing records, no tombstones, rebuild conflict check clean.
+- Removed the "Sion's Tab agent" attribution from pages, docs, tools, workflow, notice and licence text.
+
+### Changed
+- Added `AGENTS.md` with the shop release rules. Updated `README.md` and `APP-README.md` to describe the current static layout and mark `build.py` as legacy.
+- No change to the `/shop/` page content: the top Garden banner on the apex site is shared apex chrome, outside this repo, and the mirror fallback banner stays.
+
 ## [0.1.2] - 2026-11-09
 
 ### Fixed

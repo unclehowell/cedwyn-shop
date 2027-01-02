@@ -5,7 +5,7 @@ derived cache: never edit it by hand; the central catalogue stays the single sou
 when a record it holds changed, and a run that can read fewer than half of the records leaves it as it was.
 Gift Shop: the record IDs come from public/index.html, public/quotes/index.html, public/terms/index.html, so a record
 cited there later is picked up on the next run with no hand-kept list. Run by .github/workflows/sync-central.yml every
-6 hours. — Sion's Tab agent"""
+6 hours."""
 import json, re, sys, time, datetime, pathlib, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = 'https://cedwyn.bucklerfamily.estate/api/catalogue/'
